@@ -1,0 +1,1811 @@
+{
+  "_languages": [
+    {
+      "code": "pt",
+      "name": "Português (Brasil)",
+      "isCJK": false
+    }
+  ],
+  "NPC": {
+    "ClickToContinue": {
+      "pt": "CLIQUE PARA CONTINUAR"
+    }
+  },
+  "MainScene": {
+    "Play": {
+      "pt": "Jogar"
+    }
+  },
+  "LoadingScene": {
+    "ZenGarden": {
+      "pt": "CARREGANDO JARDIM ZEN..."
+    },
+    "Materials": {
+      "pt": "CARREGANDO MATERIAIS..."
+    },
+    "Plants": {
+      "pt": "CARREGANDO PLANTAS..."
+    },
+    "Zombies": {
+      "pt": "CARREGANDO ZUMBIS..."
+    },
+    "Dinosaurs": {
+      "pt": "CARREGANDO DINOSSAUROS..."
+    },
+    "Musics": {
+      "pt": "CARREGANDO MÚSICAS..."
+    },
+    "SFXs": {
+      "pt": "CARREGANDO EFEITOS SONOROS..."
+    },
+    "Levels": {
+      "pt": "CARREGANDO FASES..."
+    },
+    "Droppings": {
+      "pt": "CARREGANDO ITENS..."
+    },
+    "Trophies": {
+      "pt": "CARREGANDO TROFÉUS..."
+    },
+    "Particles": {
+      "pt": "CARREGANDO PARTÍCULAS..."
+    },
+    "Worldmaps": {
+      "pt": "CARREGANDO MAPAS..."
+    },
+    "Others": {
+      "pt": "CARREGANDO OUTROS OBJETOS..."
+    }
+  },
+  "SettingLyrics": {
+    "Title": {
+      "pt": "Configurações"
+    },
+    "MusicSpeed": {
+      "pt": "Velocidade da música"
+    },
+    "Music": {
+      "pt": "Música"
+    },
+    "MusicPacks": {
+      "pt": "Pacotes de música"
+    },
+    "SoundFX": {
+      "pt": "Efeitos sonoros"
+    },
+    "Language": {
+      "pt": "Idioma"
+    },
+    "Difficulty": {
+      "pt": "Dificuldade"
+    },
+    "Resolution": {
+      "pt": "Resolução"
+    },
+    "ResolutionDefault": {
+      "pt": "Padrão"
+    },
+    "CursorStyle": {
+      "pt": "Estilo do cursor"
+    },
+    "CursorStyleOptions": {
+      "Default": {
+        "pt": "Padrão"
+      },
+      "Soft": {
+        "pt": "Suave"
+      },
+      "Unchanged": {
+        "pt": "Sem alterações"
+      }
+    },
+    "CardLayer": {
+      "Title": {
+        "pt": "Camada das cartas"
+      },
+      "Bottom": {
+        "pt": "INFERIOR"
+      },
+      "Transparent": {
+        "pt": "TRANSPARENTE"
+      },
+      "Top": {
+        "pt": "SUPERIOR"
+      }
+    },
+    "AllowCheat": {
+      "pt": "Permitir trapaças"
+    },
+    "ShowKeyboardTip": {
+      "pt": "Exibir atalhos do teclado"
+    },
+    "PlantKeyboardTip": {
+      "pt": "Exibir atalhos das plantas"
+    },
+    "KeyBinds": {
+      "pt": "Atalhos do teclado"
+    },
+    "ShowFPS": {
+      "pt": "Exibir FPS"
+    },
+    "SandBoxLevel": {
+      "pt": "Fase do modo Sandbox"
+    },
+    "SquareTipMode": {
+      "pt": "Indicador de casas para plantio"
+    },
+    "SquareTipModeOptions": {
+      "EachSquare": {
+        "pt": "Cada casa"
+      },
+      "Crossing": {
+        "pt": "Cruzamento"
+      },
+      "None": {
+        "pt": "Nenhum"
+      }
+    },
+    "FullScreen": {
+      "pt": "Tela cheia"
+    },
+    "AnimationMaxFrameRate": {
+      "pt": "Taxa máxima de quadros"
+    },
+    "AnimationMaxFrameRateUnlimited": {
+      "pt": "Ilimitada"
+    },
+    "AnimationMaxFrameRateSuggestion": {
+      "pt": "(É recomendável reiniciar o jogo ao alterar esta opção durante uma fase)"
+    },
+    "AudioLoadMode": {
+      "pt": "Modo de carregamento de áudio"
+    },
+    "WebAudio": {
+      "pt": "WEB\n(reproduz imediatamente, mas pode causar lentidão)"
+    },
+    "DomAudio": {
+      "pt": "DOM\n(qualidade perfeita, mas pode apresentar atrasos)"
+    },
+    "QuitGame": {
+      "pt": "Sair do jogo"
+    },
+    "TileTurnip": {
+      "pt": "Padrão do Tile Turnip"
+    },
+    "ClassicCardBG": {
+      "pt": "Fundo clássico das cartas"
+    },
+    "PocketUI": {
+      "pt": "Interface no estilo original"
+    },
+    "ZombieAlert": {
+      "pt": "Alerta de zumbis"
+    },
+    "PlayerProperties": {
+      "pt": "Dados do jogador"
+    }
+  },
+  "PlayerListLyrics": {
+    "Title": {
+      "pt": "Lista de jogadores"
+    },
+    "Cancel": {
+      "pt": "CANCELAR"
+    },
+    "DeleteTitle": {
+      "pt": "Tem certeza?"
+    },
+    "DeleteIllustration": {
+      "pt": "      Se você excluir o jogador selecionado, ele não poderá ser recuperado."
+    },
+    "Create": {
+      "pt": "CRIAR"
+    },
+    "Edit": {
+      "pt": "EDITAR"
+    },
+    "Import": {
+      "pt": "IMPORTAR"
+    },
+    "FixPlayer": {
+      "pt": "REPARAR JOGADOR"
+    },
+    "Fixing": {
+      "pt": "REPARANDO..."
+    },
+    "Export": {
+      "pt": "EXPORTAR"
+    },
+    "Confirm": {
+      "pt": "CONFIRMAR"
+    },
+    "Delete": {
+      "pt": "EXCLUIR"
+    }
+  },
+  "PlayerPropsLyrics": {
+    "Title": {
+      "pt": "DADOS DO JOGADOR"
+    },
+    "Save": {
+      "pt": "SALVAR"
+    }
+  },
+  "GamePaused": {
+    "AutoPause": {
+      "pt": "Pausar ao perder o foco da janela"
+    },
+    "Title": {
+      "pt": "Jogo pausado"
+    },
+    "ExitToMap": {
+      "pt": "SAIR DA FASE"
+    },
+    "Restart": {
+      "pt": "REINICIAR"
+    },
+    "Resume": {
+      "pt": "CONTINUAR"
+    },
+    "ExitTitle": {
+      "pt": "Sair da fase?"
+    },
+    "ExitDescription": {
+      "pt": "Tem certeza de que deseja sair da fase?\nIsso fará você perder todo o progresso atual nesta fase."
+    },
+    "ExitSure": {
+      "pt": "SAIR"
+    },
+    "ExitCancel": {
+      "pt": "CANCELAR"
+    },
+    "RestartTitle": {
+      "pt": "Reiniciar a fase?"
+    },
+    "RestartDescription": {
+      "pt": "Tem certeza de que deseja reiniciar a fase?"
+    },
+    "RestartSure": {
+      "pt": "REINICIAR"
+    },
+    "RestartCancel": {
+      "pt": "CANCELAR"
+    }
+  },
+  "SeedChooser": {
+    "ChooseYourSeeds": {
+      "pt": "Escolha suas plantas!"
+    },
+    "BoostCount": {
+      "pt": "IMPULSOS RESTANTES:  <BOOST>"
+    },
+    "BoostButton": {
+      "pt": "IMPULSO"
+    }
+  },
+  "FanmadeWindow": {
+    "Title": {
+      "pt": "TESTES DE FASES"
+    },
+    "PlayLocalLevel": {
+      "pt": "Jogar fases personalizadas"
+    }
+  },
+  "UpdateWindow": {
+    "Title": {
+      "pt": "ATUALIZAÇÕES"
+    },
+    "GoToOfficialWebsite": {
+      "pt": "IR PARA O SITE OFICIAL"
+    }
+  },
+  "Arcade": {
+    "Title": {
+      "pt": "Minijogos extras!"
+    },
+    "PlantDecoding": {
+      "GemEarned": {
+        "pt": "Você ganhou @ hoje!"
+      },
+      "GemMissed": {
+        "pt": "Você perdeu as gemas de hoje!"
+      },
+      "BaseCount": {
+        "pt": "Quantidade de plantas"
+      },
+      "CodeCount": {
+        "pt": "Tamanho do código"
+      },
+      "StepTitle": {
+        "pt": "Tentativas: "
+      },
+      "Change": {
+        "pt": "Posição incorreta"
+      },
+      "Correct": {
+        "pt": "Correto"
+      },
+      "Half": {
+        "pt": "Parcial"
+      },
+      "Fault": {
+        "pt": "Tudo errado"
+      },
+      "Confirm": {
+        "pt": "CONFIRMADO"
+      }
+    }
+  },
+  "WorldUnlockerLyrics": {
+    "Unlock": {
+      "pt": "DESBLOQUEAR"
+    }
+  },
+  "Pinata": {
+    "Title": {
+      "pt": "Quebre 3 piñatas da festa"
+    },
+    "Description": {
+      "pt": "CLIQUE para abrir e descobrir o tesouro que há dentro."
+    },
+    "Prize": {
+      "Gems": {
+        "pt": "<PRIZECOUNT> Joia<S>!"
+      },
+      "Coins": {
+        "pt": "<PRIZECOUNT> Moeda<S>!"
+      },
+      "Sprouts": {
+        "pt": "<PRIZECOUNT> Broto<S>!"
+      },
+      "Tickets": {
+        "pt": "<PRIZECOUNT> Ingresso<S>!"
+      }
+    }
+  },
+  "InGameScene": {
+    "LetsRock": {
+      "pt": "Vamos nessa!"
+    },
+    "PresetLetsRock": {
+      "pt": "Vamos nessa!"
+    },
+    "GamingWarn": {
+      "Ready": {
+        "pt": "Preparar..."
+      },
+      "Set": {
+        "pt": "Atenção..."
+      },
+      "Fight": {
+        "pt": "LUTAR!"
+      },
+      "Plant": {
+        "pt": "PLANTAR!"
+      },
+      "Match": {
+        "pt": "COMBINAR!"
+      },
+      "Swap": {
+        "pt": "TROCAR!"
+      },
+      "Roll": {
+        "pt": "ROLAR!"
+      },
+      "Music": {
+        "pt": "MÚSICA!"
+      },
+      "Fire": {
+        "pt": "ATIRAR!"
+      },
+      "PlanYourDefenses": {
+        "pt": "Planeje suas defesas!"
+      },
+      "HugeWave": {
+        "pt": "UMA HORDA GIGANTE DE ZUMBIS ESTÁ SE APROXIMANDO!"
+      },
+      "FinalWave": {
+        "pt": "ÚLTIMA ONDA!"
+      }
+    },
+    "GameLoseTip": {
+      "BrainEaten": {
+        "pt": "OS ZUMBIS COMERAM SEU CÉREBRO!"
+      },
+      "ShipDestroyed": {
+        "pt": "OS ZUMBIS DESTRUÍRAM SEU NAVIO!"
+      },
+      "PlantEaten": {
+        "pt": "OS ZUMBIS DERROTARAM SUA PLANTA!"
+      },
+      "TNTExploded": {
+        "pt": "OS ZUMBIS DETONARAM SUA DINAMITE!"
+      }
+    },
+    "WaveEvent": {
+      "[WARNING_LEPRACHAUNS]": {
+        "StringMultiLanguage": {
+          "pt": "Duendes!"
+        }
+      },
+      "[WARNING_EGGS]": {
+        "StringMultiLanguage": {
+          "pt": "OVOS!"
+        }
+      },
+      "[WARNING_THUNDER_STRIKE]": {
+        "StringMultiLanguage": {
+          "pt": "Relâmpagos!"
+        }
+      },
+      "[WARNING_QIGONG_STRIKE]": {
+        "StringMultiLanguage": {
+          "pt": "Ataque de Qigong!"
+        }
+      },
+      "[WARNING_ROCKET_STRIKE]": {
+        "StringMultiLanguage": {
+          "pt": "Ataque de foguetes!"
+        }
+      },
+      "Sandstorm": {
+        "pt": "Tempestade de areia!"
+      },
+      "Snowstorm": {
+        "pt": "Nevasca!"
+      },
+      "RaidingParty": {
+        "pt": "Invasores!"
+      },
+      "[WARNING_QIGONG_HOLE]": {
+        "StringMultiLanguage": {
+          "pt": "Provação de Qigong!"
+        }
+      },
+      "[WARNING_GRAVESTONE_SPAWN]": {
+        "StringMultiLanguage": {
+          "pt": "Necromancia!"
+        }
+      },
+      "[WARNING_JETPACKRAIN]": {
+        "StringMultiLanguage": {
+          "pt": "Rajada Astronáutica!"
+        }
+      },
+      "[WARNING_PILOTRAIN]": {
+        "StringMultiLanguage": {
+          "pt": "Relâmpago Piloto!"
+        }
+      },
+      "[WARNING_SPIDERRAIN]": {
+        "StringMultiLanguage": {
+          "pt": "Enxame de Robôs!"
+        }
+      },
+      "[WARNING_SAPSPAWN]": {
+        "StringMultiLanguage": {
+          "pt": "Chuva de Seiva!"
+        }
+      },
+      "[WARNING_MISSILE]": {
+        "StringMultiLanguage": {
+          "pt": "Míssil Carregado!"
+        }
+      },
+      "[WARNING_LOW_TIDE]": {
+        "StringMultiLanguage": {
+          "pt": "Maré Baixa!"
+        }
+      },
+      "[WARNING_PARACHUTERAIN]": {
+        "StringMultiLanguage": {
+          "pt": "Chuva de Paraquedas!"
+        }
+      }
+    },
+    "WrittenBy": {
+      "pt": "Apresentado por: <AUTHOR_NAME>"
+    },
+    "Challenge": {
+      "Left": {
+        "pt": "Restam <COUNT>"
+      },
+      "PlantCountLimit": {
+        "pt": "Nunca tenha mais de <PLANTCOUNT> planta<S>"
+      },
+      "PlantProtection": {
+        "pt": "Sobreviva e proteja as plantas em perigo"
+      },
+      "PlantLoseLimit": {
+        "pt": "Não perca mais de <PLANTCOUNT> planta<S>"
+      },
+      "LastStand": {
+        "pt": "Planeje sua defesa e derrote os zumbis"
+      },
+      "SunCostLimit": {
+        "pt": "Não gaste mais de <SUNCOUNT> de sol"
+      },
+      "SunProduceRequest": {
+        "pt": "Produza pelo menos <SUNCOUNT> de sol"
+      },
+      "SunCostCountdown": {
+        "pt": "Não gaste sol por <TIME> segundo<S>"
+      },
+      "ZombieKillCountDown": {
+        "pt": "Derrote <ZOMBIECOUNT> zumbi<ZS> em <TIME> segundo<TS>"
+      },
+      "SurviveAttack": {
+        "pt": "Sobreviva ao ataque zumbi"
+      },
+      "SurviveMassiveAttack": {
+        "pt": "Sobreviva a um ataque massivo em <WORLDNAME>"
+      },
+      "SurviveFightAlone": {
+        "pt": "Sobreviva apenas com a única planta disponível"
+      },
+      "SurviveWithoutMower": {
+        "pt": "Sobreviva sem nenhum cortador de grama"
+      },
+      "SurviveWhileTNT": {
+        "pt": "Sobreviva sem detonar os barris de dinamite"
+      },
+      "SunBomb": {
+        "pt": "Sobreviva enquanto Bombas de Sol caem"
+      },
+      "MoldColonies": {
+        "pt": "Sobreviva sem plantar nas colônias de mofo do Dave"
+      },
+      "Deadline": {
+        "pt": "Conclua a fase em até <COUNTDOWN> segundos"
+      },
+      "FlowerLine": {
+        "pt": "Não deixe os zumbis pisotearem as flores"
+      },
+      "Potion": {
+        "pt": "Sobreviva enquanto poções malignas fortalecem os zumbis"
+      },
+      "GivenPlants": {
+        "pt": "Sobreviva ao ataque zumbi com as plantas fornecidas"
+      },
+      "CamelTouch": {
+        "pt": "Combine os símbolos para destruir os zumbis"
+      },
+      "CannonAway": {
+        "pt": "Alcance a pontuação-alvo"
+      },
+      "QigongHole": {
+        "pt": "Sobreviva enquanto Buracos Negros de Qigong varrem o gramado"
+      },
+      "Bowling": {
+        "pt": "Lance bolas de boliche para esmagar os zumbis"
+      }
+    }
+  },
+  "WorldMapScene": {
+    "World": {
+      "Default": {
+        "Name": {
+          "pt": "Mundo desconhecido"
+        },
+        "EndlessZoneName": {
+          "pt": "Zona Infinita desconhecida"
+        },
+        "EndlessZoneMiniGameName": {
+          "pt": "Minijogo desconhecido da Zona Infinita"
+        },
+        "Description": {
+          "pt": "Sem descrição!"
+        }
+      },
+      "Tutorial": {
+        "Name": {
+          "pt": "Sua Casa"
+        },
+        "EndlessZoneName": {
+          "pt": "Sua Casa"
+        },
+        "EndlessZoneMiniGameName": {
+          "pt": "Sua Casa"
+        },
+        "Description": {
+          "pt": "Sua casa."
+        }
+      },
+      "Egypt": {
+        "Name": {
+          "pt": "Antigo Egito"
+        },
+        "EndlessZoneName": {
+          "pt": "Pirâmide da Perdição"
+        },
+        "EndlessZoneMiniGameName": {
+          "pt": "Memória da Múmia"
+        },
+        "Description": {
+          "pt": "Zumbis invadiram uma das primeiras civilizações da Terra! Enfrente monstros mumificados e muito mais sob o sol escaldante do Egito, por volta de 2500 a.C.!"
+        }
+      },
+      "Pirate": {
+        "Name": {
+          "pt": "Mares Piratas"
+        },
+        "EndlessZoneName": {
+          "pt": "Tesouro do Homem Morto"
+        },
+        "Description": {
+          "pt": "Estamos em 1679, a era de ouro da pirataria zumbi! Proteja seu tesouro e, principalmente, suas plantas, enquanto os zumbis vão ao mar para saquear seus cérebros!"
+        }
+      },
+      "Cowboy": {
+        "Name": {
+          "pt": "Velho Oeste"
+        },
+        "EndlessZoneName": {
+          "pt": "Grande e Mau Butte"
+        },
+        "Description": {
+          "pt": "Percorra a trilha empoeirada para enfrentar os zumbis fora da lei de antigamente! Reúna suas plantas para a grande corrida por cérebros de 1850!"
+        }
+      },
+      "Kongfu": {
+        "Name": {
+          "pt": "Templo do Kung Fu"
+        },
+        "EndlessZoneName": {
+          "pt": "Competições de Artes Marciais"
+        },
+        "Description": {
+          "pt": "Volte a 1673, quando a cultura do kung fu se espalhava por toda a China. Você está preparado para o confronto entre plantas habilidosas e zumbis experientes?"
+        }
+      },
+      "Future": {
+        "Name": {
+          "pt": "Futuro Distante"
+        },
+        "EndlessZoneName": {
+          "pt": "Terror do Amanhã"
+        },
+        "Description": {
+          "pt": "No ano de 2323, os zumbis terão aperfeiçoado a extração de cérebros como uma ciência! Será que as plantas do futuro podem salvar você dos mortos-vivos de amanhã?"
+        }
+      },
+      "Dark": {
+        "Name": {
+          "pt": "Idade das Trevas"
+        },
+        "EndlessZoneName": {
+          "pt": "Desafio de Arthur"
+        },
+        "Description": {
+          "pt": "Traga seus mortos-vivos para o ano 948! Colha cogumelos na escuridão e enfrente zumbis medievais dos tempos antigos!"
+        }
+      },
+      "Beach": {
+        "Name": {
+          "pt": "Praia da Grande Onda"
+        },
+        "EndlessZoneName": {
+          "pt": "Tocha Tiki-errante"
+        },
+        "EndlessZoneMiniGameName": {
+          "pt": "Boliche de Nozes"
+        },
+        "Description": {
+          "pt": "Viaje de volta aos anos 60 e pegue onda no mar! As marés estão mudando e esses zumbis radicais deixam a água bem perigosa!"
+        }
+      },
+      "Iceage": {
+        "Name": {
+          "pt": "Cavernas Congelantes"
+        },
+        "EndlessZoneName": {
+          "pt": "Campo de Batalha Congelado"
+        },
+        "Description": {
+          "pt": "Explore as terras congeladas da pré-história e encare os zumbis mais frios de todos. Cuidado com os ventos gelados ou suas plantas virarão vegetais congelados!"
+        }
+      },
+      "Lostcity": {
+        "Name": {
+          "pt": "Cidade Perdida"
+        },
+        "EndlessZoneName": {
+          "pt": "Templo da Florescência"
+        },
+        "Description": {
+          "pt": "Descubra a cidade perdida do ouro, onde o sol é abundante e os zumbis estão por toda parte! Use ladrilhos especiais para ganhar sol extra!"
+        }
+      },
+      "Eighties": {
+        "Name": {
+          "pt": "Turnê da Mixtape Neon"
+        },
+        "EndlessZoneName": {
+          "pt": "Grandes Sucessos"
+        },
+        "Description": {
+          "pt": "Prepare o laquê e volte para os anos 1980! Com música sintetizada e zumbis radicais vorazes, esta festa vai exigir o MÁXIMO de você!"
+        }
+      },
+      "Dino": {
+        "Name": {
+          "pt": "Pântano Jurássico"
+        },
+        "EndlessZoneName": {
+          "pt": "Poços de Cérebros de La Brainsa"
+        },
+        "Description": {
+          "pt": "O chão treme sob os passos de lagartos gigantes! Dinossauros rondam o passado, deixando os zumbis pré-históricos em fúria total!"
+        }
+      },
+      "Sky": {
+        "Name": {
+          "pt": "Fortaleza Aérea"
+        },
+        "EndlessZoneName": {
+          "pt": "Firmamento Trovejante"
+        },
+        "Description": {
+          "pt": "Este é o céu vasto e infinito, com nuvens cheias de relâmpagos perigosos. Zumbis pilotam todo tipo de arma — você enfrentará desafios inéditos!"
+        }
+      },
+      "Modern": {
+        "Name": {
+          "pt": "Tempos Modernos"
+        },
+        "EndlessZoneName": {
+          "pt": "Estrada para a Zona Infinita"
+        },
+        "Description": {
+          "pt": "O fim é o começo! Volte para instantes antes de partir em uma disputa contemporânea recheada de zumbis de todas as eras!"
+        }
+      }
+    },
+    "LOD": {
+      "PlayEvent": {
+        "pt": "JOGAR EVENTO"
+      },
+      "RetryEvent": {
+        "pt": "TENTAR NOVAMENTE"
+      },
+      "Retry": {
+        "pt": "TENTAR DE NOVO"
+      },
+      "Free": {
+        "pt": "grátis em <LEFTTIME>"
+      },
+      "Tomorrow": {
+        "pt": "<LEFTTIME> até o próximo"
+      },
+      "FiveTimePrizes": {
+        "Title": {
+          "pt": "Ganhar Prêmios 3x?"
+        }
+      },
+      "TicketLeftTime": {
+        "pt": "Expira em <LEFTTIME>!"
+      }
+    }
+  },
+  "LevelName": {
+    "[EPIC_QUEST_BEGHOULED_BLITZ_001_LEVEL_NAME]": {
+      "pt": "Missão Épica - Bejeweled Relâmpago - Etapa <LEVELNUMBER>"
+    },
+    "[TRY_THE_PLANT]": {
+      "pt": "Experimente a <PLANTNAME>"
+    },
+    "[TUTORIAL_LEVEL_NAME]": {
+      "pt": "Casa de <PLAYERNAME> - Dia <LEVELNUMBER>"
+    },
+    "[EPIC_PLANT_DEMO_ARMA_LEVEL_NAME]": {
+      "pt": "Demonstração da Família Armaminta"
+    },
+    "[EPIC_PLANT_ARMA_LEVEL_NAME]": {
+      "pt": "Família Armaminta - Fase <LEVELNUMBER>"
+    },
+    "[EPIC_PLANT_DEMO_PEPPER_LEVEL_NAME]": {
+      "pt": "Demonstração da Família Pimentaminta"
+    },
+    "[EPIC_PLANT_PEPPER_LEVEL_NAME]": {
+      "pt": "Família Pimentaminta - Fase <LEVELNUMBER>"
+    },
+    "[EPIC_PLANT_DEMO_CONCEAL_LEVEL_NAME]": {
+      "pt": "Demonstração da Família Ocultaminta"
+    },
+    "[EPIC_PLANT_CONCEAL_LEVEL_NAME]": {
+      "pt": "Família Ocultaminta - Fase <LEVELNUMBER>"
+    },
+    "[EPIC_PLANT_DEMO_REINFORCE_LEVEL_NAME]": {
+      "pt": "Demonstração da Família Forteminta"
+    },
+    "[EPIC_PLANT_REINFORCE_LEVEL_NAME]": {
+      "pt": "Família Forteminta - Fase <LEVELNUMBER>"
+    },
+    "[EPIC_PLANT_DEMO_ENLIGHTEN_LEVEL_NAME]": {
+      "pt": "Demonstração da Família Iluminaminta"
+    },
+    "[EPIC_PLANT_ENLIGHTEN_LEVEL_NAME]": {
+      "pt": "Família Iluminaminta - Fase <LEVELNUMBER>"
+    },
+    "[EPIC_PLANT_DEMO_APPEASE_LEVEL_NAME_2]": {
+      "pt": "Demonstração da Família Apaziguaminta II"
+    },
+    "[EPIC_PLANT_APPEASE_LEVEL_NAME_2]": {
+      "pt": "Família Apaziguaminta - Parte II - Fase <LEVELNUMBER>"
+    },
+    "[EPIC_PLANT_DEMO_APPEASE_LEVEL_NAME_1]": {
+      "pt": "Demonstração da Família Apaziguaminta I"
+    },
+    "[EPIC_PLANT_APPEASE_LEVEL_NAME_1]": {
+      "pt": "Família Apaziguaminta - Parte I - Fase <LEVELNUMBER>"
+    },
+    "[EPIC_PLANT_DEMO_LEVEL_NAME]": {
+      "pt": "Demonstração da <PLANTNAME>"
+    },
+    "[EPIC_PLANT_LEVEL_NAME]": {
+      "pt": "<PLANTNAME> - Fase <LEVELNUMBER>"
+    },
+    "[LOD_LEVEL_NAME]": {
+      "pt": "Festa da Piñata"
+    },
+    "[CHALLENGE_LASTSTAND_A_NAME]": {
+      "pt": "Última Resistência - 1"
+    },
+    "[CHALLENGE_LASTSTAND_B_NAME]": {
+      "pt": "Última Resistência - 2"
+    },
+    "[CHALLENGE_LASTSTAND_C_NAME]": {
+      "pt": "Última Resistência - 3"
+    },
+    "[CHALLENGE_PRESET_A_NAME]": {
+      "pt": "Preparado para Tudo - 1"
+    },
+    "[CHALLENGE_PRESET_B_NAME]": {
+      "pt": "Preparado para Tudo - 2"
+    },
+    "[CHALLENGE_PRESET_C_NAME]": {
+      "pt": "Preparado para Tudo - 3"
+    },
+    "[CHALLENGE_PROTECT_A_NAME]": {
+      "pt": "Salve Nossas Sementes - 1"
+    },
+    "[CHALLENGE_PROTECT_B_NAME]": {
+      "pt": "Salve Nossas Sementes - 2"
+    },
+    "[CHALLENGE_PROTECT_C_NAME]": {
+      "pt": "Salve Nossas Sementes - 3"
+    },
+    "[ULTIMATE_BATTLE]": {
+      "pt": "Batalha Suprema"
+    },
+    "[EGYPT_CHALLENGE_MINIGAME_A_NAME]": {
+      "pt": "Memória da Múmia - 1"
+    },
+    "[EGYPT_CHALLENGE_MINIGAME_B_NAME]": {
+      "pt": "Memória da Múmia - 2"
+    },
+    "[EGYPT_CHALLENGE_MINIGAME_C_NAME]": {
+      "pt": "Memória da Múmia - 3"
+    },
+    "[PIRATE_CHALLENGE_MINIGAME_A_NAME]": {
+      "pt": "Canhões a Postos - 1"
+    },
+    "[PIRATE_CHALLENGE_MINIGAME_B_NAME]": {
+      "pt": "Canhões a Postos - 2"
+    },
+    "[PIRATE_CHALLENGE_MINIGAME_C_NAME]": {
+      "pt": "Canhões a Postos - 3"
+    },
+    "[WEST_CHALLENGE_MINIGAME_NAME]": {
+      "pt": "Curral Nada Legal - Fase <LEVELNUMBER>"
+    },
+    "[FUTURE_CHALLENGE_MINIGAME_NAME]": {
+      "pt": "Sozinho - Fase <LEVELNUMBER>"
+    },
+    "[EGYPT_LEVEL_NAME]": {
+      "pt": "Antigo Egito - Dia <LEVELNUMBER>"
+    },
+    "[PIRATE_LEVEL_NAME]": {
+      "pt": "Mares Piratas - Dia <LEVELNUMBER>"
+    },
+    "[WEST_LEVEL_NAME]": {
+      "pt": "Velho Oeste - Dia <LEVELNUMBER>"
+    },
+    "[KONGFU_LEVEL_NAME]": {
+      "pt": "Templo do Kung Fu - Dia <LEVELNUMBER>"
+    },
+    "[FUTURE_LEVEL_NAME]": {
+      "pt": "Futuro Distante - Dia <LEVELNUMBER>"
+    },
+    "[DARKAGES_LEVEL_NAME]": {
+      "pt": "Idade das Trevas - Noite <LEVELNUMBER>"
+    },
+    "[BEACH_LEVEL_NAME]": {
+      "pt": "Praia da Grande Onda - Dia <LEVELNUMBER>"
+    },
+    "[ICEAGE_LEVEL_NAME]": {
+      "pt": "Cavernas Congelantes - Dia <LEVELNUMBER>"
+    },
+    "[LOSTCITY_LEVEL_NAME]": {
+      "pt": "Cidade Perdida - Dia <LEVELNUMBER>"
+    },
+    "[SKYCITY_LEVEL_NAME]": {
+      "pt": "Fortaleza Aérea - Dia <LEVELNUMBER>"
+    },
+    "[EIGHTIES_LEVEL_NAME]": {
+      "pt": "Turnê da Mixtape Neon - Dia <LEVELNUMBER>"
+    },
+    "[DINO_LEVEL_NAME]": {
+      "pt": "Pântano Jurássico - Dia <LEVELNUMBER>"
+    },
+    "[MODERN_LEVEL_NAME]": {
+      "pt": "Tempos Modernos - Dia <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_EGYPT_LEVEL_NAME]": {
+      "pt": "Pirâmide da Perdição - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_PIRATE_LEVEL_NAME]": {
+      "pt": "Tesouro do Homem Morto - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_COWBOY_LEVEL_NAME]": {
+      "pt": "Grande e Mau Butte - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_KONGFU_LEVEL_NAME]": {
+      "pt": "Competições de Artes Marciais - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_SKYCITY_LEVEL_NAME]": {
+      "pt": "Firmamento Trovejante - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_FUTURE_LEVEL_NAME]": {
+      "pt": "Terror do Amanhã - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_DARKAGES_LEVEL_NAME]": {
+      "pt": "Desafio de Arthur - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_BEACH_LEVEL_NAME]": {
+      "pt": "Tocha Tiki-errante - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_ICEAGE_LEVEL_NAME]": {
+      "pt": "Campo de Batalha Congelado - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_LOSTCITY_LEVEL_NAME]": {
+      "pt": "Templo da Florescência - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_EIGHTIES_LEVEL_NAME]": {
+      "pt": "Grandes Sucessos - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_DINO_LEVEL_NAME]": {
+      "pt": "Poços de Cérebros de La Brainsa - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_MODERN_LEVEL_NAME]": {
+      "pt": "Estrada para a Zona Infinita - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_EGYPT_MINIGAME_LEVEL_NAME]": {
+      "pt": "Memória da Múmia - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_PIRATE_MINIGAME_LEVEL_NAME]": {
+      "pt": "Canhões a Postos - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_COWBOY_MINIGAME_LEVEL_NAME]": {
+      "pt": "Curral Nada Legal - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_FUTURE_MINIGAME_LEVEL_NAME]": {
+      "pt": "Sozinho - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_MODERN_MINIGAME_LEVEL_NAME]": {
+      "pt": "Bejeweled - Fase <LEVELNUMBER>"
+    },
+    "[DANGER_ROOM_BEACH_MINIGAME_LEVEL_NAME]": {
+      "pt": "Boliche de Nozes - Fase <LEVELNUMBER>"
+    }
+  },
+  "LevelDescription": {
+    "[TRY_THE_PLANT]": {
+      "pt": "Experimente a <PLANTNAME>"
+    },
+    "[MEET_ARMA_FAMILY]": {
+      "pt": "Conheça a Família Armaminta!"
+    },
+    "[MEET_PEPPER_FAMILY]": {
+      "pt": "Conheça a Família Pimentaminta!"
+    },
+    "[MEET_CONCEAL_FAMILY]": {
+      "pt": "Conheça a Família Ocultaminta!"
+    },
+    "[MEET_APPEASE_FAMILY]": {
+      "pt": "Conheça a Família Apaziguaminta!"
+    },
+    "[MEET_ENLIGHTEN_FAMILY]": {
+      "pt": "Conheça a Família Iluminaminta!"
+    },
+    "[MEET_REINFORCE_FAMILY]": {
+      "pt": "Conheça a Família Forteminta!"
+    },
+    "[PLAYERS_HOUSE]": {
+      "pt": "Casa de <PLAYERNAME>"
+    },
+    "[PLAYERS_ATTEMPT_TO_GET_PLANT]": {
+      "pt": "A tentativa de <PLAYERNAME> de conseguir <PLANTNAME>!"
+    },
+    "[PLAYERS_TRIP_TO_LOD]": {
+      "pt": "A Festa da Piñata de <PLAYERNAME>!"
+    },
+    "[PLAYERS_TRIP_TO_SKYCITY]": {
+      "pt": "A Fortaleza Aérea de <PLAYERNAME>!"
+    },
+    "[PLAYERS_TRIP_TO_DINO]": {
+      "pt": "A viagem de <PLAYERNAME> ao Pântano Jurássico!"
+    },
+    "[PLAYERS_TRIP_TO_MODERN]": {
+      "pt": "A viagem de <PLAYERNAME> aos Tempos Modernos!"
+    },
+    "[PLAYERS_TRIP_TO_EGYPT]": {
+      "pt": "A viagem de <PLAYERNAME> ao Antigo Egito!"
+    },
+    "[PLAYERS_TRIP_TO_PIRATE_SHIP]": {
+      "pt": "A viagem de <PLAYERNAME> aos Mares Piratas!"
+    },
+    "[PLAYERS_TRIP_TO_WEST]": {
+      "pt": "A viagem de <PLAYERNAME> ao Velho Oeste!"
+    },
+    "[PLAYERS_TRIP_TO_KONGFU]": {
+      "pt": "A viagem de <PLAYERNAME> ao Templo do Kung Fu!"
+    },
+    "[PLAYERS_TRIP_TO_FUTURE]": {
+      "pt": "A viagem de <PLAYERNAME> ao Futuro Distante!"
+    },
+    "[PLAYERS_TRIP_TO_DARKAGES]": {
+      "pt": "A viagem de <PLAYERNAME> à Idade das Trevas!"
+    },
+    "[PLAYERS_TRIP_TO_BEACH]": {
+      "pt": "A viagem de <PLAYERNAME> à Praia da Grande Onda!"
+    },
+    "[PLAYERS_TRIP_TO_ICEAGE]": {
+      "pt": "A viagem de <PLAYERNAME> às Cavernas Congelantes!"
+    },
+    "[PLAYERS_TRIP_TO_LOSTCITY]": {
+      "pt": "A viagem de <PLAYERNAME> à Cidade Perdida!"
+    },
+    "[PLAYERS_TRIP_TO_EIGHTIES]": {
+      "pt": "A viagem de <PLAYERNAME> à Turnê da Mixtape Neon!"
+    },
+    "[PLAYERS_TRIP_TO_DANGER_ROOM]": {
+      "pt": "Zona Infinita!"
+    },
+    "[PLAYERS_TRIP_TO_DANGER_ROOM_MINIGAME]": {
+      "pt": "O jogo nunca termina!"
+    },
+    "[PLAYERS_TRIP_TO_PREVIEW]": {
+      "pt": "O Jardim de Diversão de <PLAYERNAME>!"
+    }
+  },
+  "LoadingTips": [
+    {
+      "pt": "Ao derrotar o Dr. Zumbão pela primeira vez em cada mundo, você enfrentará as fases de expansão. A dificuldade aumenta bastante — fortaleça suas plantas primeiro!"
+    },
+    {
+      "pt": "Não use Trevos ou Couves Furacão na Fortaleza Aérea!"
+    },
+    {
+      "pt": "Congelar os barris dos Zumbis Roladores de Barril apenas os deixa mais lentos."
+    },
+    {
+      "pt": "Você pode melhorar um pouco seus reflexos aumentando a velocidade da música na janela de Configurações."
+    },
+    {
+      "pt": "Colete medalhas de plantas usando os REFORÇOS!"
+    },
+    {
+      "pt": "Colete todas as medalhas de cada planta da mesma família para desbloquear a menta dessa família!"
+    },
+    {
+      "pt": "Plantas arremessadoras podem derrotar os pilotos dos Zumbis Aviadores, mas talvez isso não seja uma boa ideia!"
+    },
+    {
+      "pt": "Mentas fortalecem temporariamente outras plantas de suas respectivas famílias!"
+    },
+    {
+      "pt": "Por trás de cada regra absurda existe um incidente igualmente absurdo."
+    },
+    {
+      "pt": "Jogue tanto as fases fáceis quanto as difíceis."
+    },
+    {
+      "pt": "Os jogos que mais combinam com seu gosto são sempre aqueles que você mesmo cria."
+    },
+    {
+      "pt": "Feito com Cocos Creator."
+    },
+    {
+      "pt": "Pressione a roda do mouse para usar alimento de planta!"
+    },
+    {
+      "pt": "Não se esqueça: após concluir Velho Oeste - Dia 20, você poderá acelerar a recarga de uma carta!"
+    },
+    {
+      "pt": "Você pode arrastar os carrinhos ou simplesmente usar a roda do mouse nos trilhos!"
+    },
+    {
+      "pt": "Você pode alterar o modo de carregamento dos áudios na janela de Configurações."
+    },
+    {
+      "pt": "Você pode modificar os atalhos de teclado exportando e importando as configurações na janela de Configurações."
+    },
+    {
+      "pt": "Pressione a tecla <KEYCODE_BANANA> para ativar um Lançador de Bananas."
+    },
+    {
+      "pt": "Pressione a tecla <KEYCODE_ALL_COLLECT> para coletar todos os sóis e moedas."
+    },
+    {
+      "pt": "O jogo ainda está em desenvolvimento. Aproveite primeiro o conteúdo que já está pronto!"
+    },
+    {
+      "pt": "Plantas que ainda não foram concluídas serão substituídas por Lança-ervilhas. Zumbis inacabados serão substituídos por Zumbis Básicos."
+    },
+    {
+      "pt": "Os personagens do jogo ficam posicionados em suas sombras, não exatamente sobre seus corpos."
+    },
+    {
+      "pt": "Plante várias colunas de Girassóis o quanto antes se quiser conseguir sóis rapidamente."
+    },
+    {
+      "pt": "Para derrotar um Zumbi Básico com uma Mina Batata, coloque-a à mesma distância em que um Cogumelo Puff consegue atirar."
+    },
+    {
+      "pt": "Pressione F12 e abra o Console se encontrar algum ERRO."
+    },
+    {
+      "pt": "Plantas que arremessam projéteis conseguem prever onde os zumbis vão interceptá-los. Mas, às vezes, isso acaba criando situações complicadas."
+    },
+    {
+      "pt": "Existem coordenadas tridimensionais no jogo... ou será que não?"
+    },
+    {
+      "pt": "Quando recebem alimento de planta, os Bok Choys agem como Bombas de Cereja."
+    },
+    {
+      "pt": "A Loja oferece no máximo 8 fantasias aleatórias por dia."
+    },
+    {
+      "pt": "Às vezes, Girassóis Duplos não são melhores que Girassóis comuns."
+    },
+    {
+      "pt": "Cogumelos-Solares produzem mais lentamente durante o dia."
+    },
+    {
+      "pt": "Nozes podem resistir a mais um ataque fatal quando recebem alimento de planta."
+    },
+    {
+      "pt": "Ervilhas Mega-metralhadoras talvez não sejam mais fortes que Ervilhas Metralhadoras. Mas quando lutam juntas..."
+    },
+    {
+      "pt": "Cogumelos Medrosos se sentem seguros quando protegidos por Abóboras."
+    },
+    {
+      "pt": "Cogumelos de Fumaça respiram usando suas “armas de bolhas”."
+    },
+    {
+      "pt": "Os projéteis dos Cardos Teleguiados seguem a fórmula a = v²/r ao fazer curvas em direção ao alvo."
+    },
+    {
+      "pt": "Projéteis lançados em arco alcançam os guarda-chuvas dos Zumbis Guarda-sol antes de atingir zumbis comuns próximos."
+    },
+    {
+      "pt": "Os gemidos dos Zumbis Múmias são diferentes dos gemidos dos Zumbis do Futuro."
+    },
+    {
+      "pt": "Para avaliar a capacidade de uma planta, não basta observar seu dano: também é preciso prestar atenção ao intervalo entre ataques."
+    },
+    {
+      "pt": "Toda moeda tem dois lados."
+    },
+    {
+      "pt": "É possível consertar Nozes. O mesmo vale para Rochas-Espinho."
+    },
+    {
+      "pt": "Quando os Bulbos de Boliche ficarem sem projéteis, plante outro sobre eles para recarregá-los imediatamente."
+    },
+    {
+      "pt": "É melhor desbloquear os novos mundos em ordem."
+    },
+    {
+      "pt": "Você pode começar a fase imediatamente com as sementes de um dos “Baralhos de Cartas Desafiadores” e ganhar gemas extras durante a fase!"
+    },
+    {
+      "pt": "Você pode vencer a fase usando “Baralhos de Cartas Desafiadores” sem alimento de planta ou cortadores de grama. Até mesmo sem bônus da pá!"
+    },
+    {
+      "pt": "Quer conseguir uma planta, mas não sabe onde encontrá-la? Consulte o Almanaque!"
+    },
+    {
+      "pt": "A distância de disparo da Cabaça de Fogo depende da velocidade com que ela balança."
+    },
+    {
+      "pt": "Pare de viajar. Comece a plantar!"
+    },
+    {
+      "pt": "Quem é “↙↘” em PvZ, mas “↖↗” em PvZ2?"
+    },
+    {
+      "pt": "A Aloe acredita que manter as Nozes Explosivas feridas com antecedência deixa a mente delas mais tranquila."
+    },
+    {
+      "pt": "Experimente também “PvZ: Universe”!"
+    },
+    {
+      "pt": "Pressione Shift + F8 para tirar uma captura de tela!"
+    }
+  ],
+  "DirectQuote": {
+    "[AIRRAID_RIGHTCLICK]": {
+      "pt": "CLIQUE COM O BOTÃO DIREITO para soltar ou arrastar a planta!"
+    },
+    "[ADVICE_PLANTFOOD_FEED]": {
+      "pt": "Coloque em uma planta para alimentá-la!"
+    },
+    "[ADVICE_PLANTFOOD_CHOOSE]": {
+      "pt": "Clique no ícone de alimento de planta!"
+    },
+    "[ADVICE_PLANTFOOD_COLLECT]": {
+      "pt": "Passe o cursor sobre o alimento de planta para coletá-lo!"
+    },
+    "[ADVICE_PLANT_SUNFLOWER_0]": {
+      "pt": "Girassóis são plantas extremamente importantes!"
+    },
+    "[ADVICE_PLANT_SUNFLOWER_1]": {
+      "pt": "Tente plantar pelo menos 3 deles!"
+    },
+    "[ADVICE_PLANT_SUNFLOWER_2]": {
+      "pt": "Plantar pelo menos 3 Girassóis aumenta suas chances de sobreviver a um ataque zumbi!"
+    },
+    "[ADVICE_READY_TO_UNLOCK_WORLD]": {
+      "pt": "Use Chaves de Mundo para desbloquear novos mundos!"
+    },
+    "[ADVICE_ZOMBIE_ONSLAUGHT]": {
+      "pt": "Não deixe os zumbis chegarem à sua casa!"
+    },
+    "[ADVICE_ENOUGH_SUN]": {
+      "pt": "Excelente! Você coletou sol suficiente para sua próxima planta!"
+    },
+    "[ADVICE_COLLECTED_SUN]": {
+      "pt": "Continue coletando sóis! Você precisará deles para cultivar mais plantas!"
+    },
+    "[ADVICE_COLLECT_SUN]": {
+      "pt": "Passe o cursor sobre o sol que está caindo para coletá-lo!"
+    },
+    "[ADVICE_PLANTED_PEASHOOTER]": {
+      "pt": "Muito bem! Você também pode plantar digitando no teclado e clicando no gramado."
+    },
+    "[ADVICE_CLICK_ON_GRASS]": {
+      "pt": "Coloque-a sobre a grama!"
+    },
+    "[ADVICE_CLICK_ON_SEEDPACKET]": {
+      "pt": "Clique no pacote de sementes!"
+    },
+    "[ADVICE_CLICK_SPROUT]": {
+      "pt": "Passe o cursor sobre o broto para pegá-lo!"
+    },
+    "[ADVICE_COLLECT_SPROUT]": {
+      "pt": "Ele estará esperando por você no Jardim Zen."
+    },
+    "[ADVICE_CLICK_COIN]": {
+      "pt": "Passe o cursor sobre a moeda para pegá-la!"
+    },
+    "[ADVICE_COLLECT_COINS]": {
+      "pt": "Colete moedas para comprar coisas legais mais tarde!"
+    },
+    "[BEGHOULED_MATCH_COUNT]": {
+      "pt": "<CURRENTMATCHES>/<MATCHESTOWIN> combinações"
+    },
+    "[ADVICE_PLANT_FOOD_BANK_FULL]": {
+      "pt": "Alimento de planta cheio! Use um antes de coletar mais."
+    },
+    "[ADVICE_NOT_ENOUGH_SUN]": {
+      "pt": "Você precisa coletar mais sóis para plantar isso!"
+    },
+    "[ADVICE_SEED_REFRESH]": {
+      "pt": "As sementes precisam de um tempo para recarregar antes de serem plantadas novamente."
+    },
+    "[GEM_OBTAIN_CONGRATE]": {
+      "pt": "Você ganhou <GEMCOUNT> gemas!"
+    },
+    "[PLANTCOSTUME_UNLOCK_CONGRATE]": {
+      "pt": "Você desbloqueou uma fantasia para <PLANTNAME>!"
+    },
+    "[UPGRADE_ENABLED]": {
+      "pt": "ATIVADO"
+    },
+    "[UPGRADE_DISABLED]": {
+      "pt": "DESATIVADO"
+    },
+    "[MARIGOLD_OBTAIN_CONGRATE]": {
+      "pt": "Parabéns! Você desbloqueou a Calêndula!"
+    },
+    "[FLOAWERPOT_PLANTFOOD_TUTORIAL]": {
+      "pt": "Clique nos Vasos Floridos com alimento de planta e sem plantas para alternar entre os locais."
+    },
+    "[WORLDMAP_PREMIUM_PLANT_UNLOCK]": {
+      "pt": "Conclua esta fase para disponibilizar <PLANTNAME> na Loja!"
+    },
+    "[POWERUP_TUTORIAL]": {
+      "pt": "Use os Poderes para derrotar os zumbis!"
+    },
+    "[SOLD_OUT]": {
+      "pt": "ESGOTADO"
+    },
+    "[PLANT_DISALLOWED]": {
+      "pt": "<PLANTNAME> não pode ser usada nesta fase."
+    },
+    "[CANNON_COMBO_TAIL]": {
+      "pt": "x Combo!"
+    },
+    "[CANNON_POINT_SCORE]": {
+      "pt": "Pontuação: "
+    },
+    "[CANNON_POINT_TARGET]": {
+      "pt": "Alvo: "
+    },
+    "[CANNON_POINT_UPGRADE]": {
+      "pt": "Melhoria: "
+    },
+    "[DAVE_CANNONMINIGAME_3_KILLED_1]": {
+      "pt": "Legal!"
+    },
+    "[DAVE_CANNONMINIGAME_3_KILLED_2]": {
+      "pt": "Beleza!"
+    },
+    "[DAVE_CANNONMINIGAME_3_KILLED_3]": {
+      "pt": "Nada mal!"
+    },
+    "[DAVE_CANNONMINIGAME_5_KILLED_1]": {
+      "pt": "Carambolas!"
+    },
+    "[DAVE_CANNONMINIGAME_5_KILLED_2]": {
+      "pt": "Show!"
+    },
+    "[DAVE_CANNONMINIGAME_5_KILLED_3]": {
+      "pt": "Que loucura!"
+    },
+    "[DAVE_CANNONMINIGAME_8_KILLED_1]": {
+      "pt": "INCRÍVEL!"
+    },
+    "[DAVE_CANNONMINIGAME_8_KILLED_2]": {
+      "pt": "EU ADORO COMBOS!"
+    },
+    "[DAVE_CANNONMINIGAME_8_KILLED_3]": {
+      "pt": "UAAAAAAU!"
+    },
+    "[DAVE_CANNONMINIGAME_12_KILLED_1]": {
+      "pt": "DEMAIS!"
+    },
+    "[DAVE_CANNONMINIGAME_12_KILLED_2]": {
+      "pt": "QUE CONFUSÃO!"
+    },
+    "[DAVE_CANNONMINIGAME_12_KILLED_3]": {
+      "pt": "T-T-TACO MONSTRUOSO!"
+    },
+    "[UPDATE_REQUEST]": {
+      "pt": "Acesse o site oficial para obter a versão mais recente (<VERSIONNAME>)!"
+    }
+  },
+  "CopyRight": {
+    "pt": "©️ 2026 Electronic Arts Inc."
+  },
+  "ZenGarden": {
+    "ShovelWindow": {
+      "Title": {
+        "pt": "Tem Certeza?"
+      },
+      "Remove": {
+        "pt": "    Você perderá <PLANTNAME> e não ganhará nada!"
+      },
+      "RemoveBoost": {
+        "pt": "    Você perderá <PLANTNAME>, mas ganhará um IMPULSO para ela!"
+      },
+      "Boost": {
+        "pt": "Você ganhou um IMPULSO para <PLANTNAME>!"
+      },
+      "Cancel": {
+        "pt": "CANCELAR"
+      },
+      "Confirm": {
+        "pt": "CONFIRMAR"
+      }
+    }
+  },
+  "Tutorial": {
+    "[PREMIUM_TITLE_0]": {
+      "pt": "BLOQUEADA"
+    },
+    "[PREMIUM_DESCRIPTION_0]": {
+      "pt": "Antes de concluir estas fases,\nvocê não pode obter esta planta."
+    },
+    "[PREMIUM_TITLE_1]": {
+      "pt": "DEMONSTRAÇÃO"
+    },
+    "[PREMIUM_DESCRIPTION_1]": {
+      "pt": "Lute ao lado destas plantas\ne conclua a fase."
+    },
+    "[PREMIUM_TITLE_2]": {
+      "pt": "COMPRAR"
+    },
+    "[PREMIUM_DESCRIPTION_2]": {
+      "pt": "Após concluir estas fases,\nvocê poderá comprar estas plantas\nna Loja."
+    },
+    "[PREMIUM_TITLE_3]": {
+      "pt": "ENCONTRE MAIS"
+    },
+    "[PREMIUM_DESCRIPTION_3]": {
+      "pt": "Continue jogando\ne mais plantas aparecerão na Loja."
+    },
+    "[EPICLEVEL_TITLE_0]": {
+      "pt": "FENDAS"
+    },
+    "[EPICLEVEL_DESCRIPTION_0]": {
+      "pt": "Fendas temporais aparecem pelo mapa.\nClique para entrar em um desafio maior."
+    },
+    "[EPICLEVEL_TITLE_1]": {
+      "pt": "RECOMPENSA"
+    },
+    "[EPICLEVEL_DESCRIPTION_1]": {
+      "pt": "Conclua o desafio\ncom plantas-alvo poderosas\ne você finalmente obterá as plantas."
+    },
+    "[EPICLEVEL_TITLE_2]": {
+      "pt": "DIFICULDADE"
+    },
+    "[EPICLEVEL_DESCRIPTION_2]": {
+      "pt": "Obter plantas poderosas\npode exigir superar desafios difíceis.\nFortaleça sua equipe, melhore suas habilidades\ne prepare-se."
+    },
+    "[ZENGARDEN_TITLE_0]": {
+      "pt": "OBTER"
+    },
+    "[ZENGARDEN_DESCRIPTION_0]": {
+      "pt": "Derrote zumbis ou use joias na loja\npara conseguir brotos."
+    },
+    "[ZENGARDEN_TITLE_1]": {
+      "pt": "CRESCIMENTO"
+    },
+    "[ZENGARDEN_DESCRIPTION_1]": {
+      "pt": "Regue, adube e cuide bem\ndos seus brotos para fazê-los crescer."
+    },
+    "[ZENGARDEN_TITLE_2]": {
+      "pt": "COLHER"
+    },
+    "[ZENGARDEN_DESCRIPTION_2]": {
+      "pt": "Use a pá nos brotos quando estiverem crescidos e saudáveis para\nganhar um IMPULSO para eles."
+    },
+    "[ZENGARDEN_TITLE_3]": {
+      "pt": "IMPULSO"
+    },
+    "[ZENGARDEN_DESCRIPTION_3]": {
+      "pt": "Plantas com IMPULSO ativam\no efeito de Adubo assim que são plantadas\nno seu gramado."
+    },
+    "[ZENGARDEN_TITLE_4]": {
+      "pt": "MEDALHAS"
+    },
+    "[ZENGARDEN_DESCRIPTION_4]": {
+      "pt": "Colete três IMPULSOS para uma planta\npara desbloquear a medalha dela."
+    },
+    "[ZENGARDEN_TITLE_5]": {
+      "pt": "MENTAS"
+    },
+    "[ZENGARDEN_DESCRIPTION_5]": {
+      "pt": "Colete TODAS as medalhas de uma Família de Plantas\npara desbloquear a Menta da família."
+    },
+    "[PINATAPARTY_TITLE_0]": {
+      "pt": "JOGAR"
+    },
+    "[PINATAPARTY_DESCRIPTION_0]": {
+      "pt": "A Festa da Piñata atualiza\ntodos os dias à meia-noite (0:00)."
+    },
+    "[PINATAPARTY_TITLE_1]": {
+      "pt": "MAIS PRÊMIOS"
+    },
+    "[PINATAPARTY_DESCRIPTION_1]": {
+      "pt": "Escolha se deseja ganhar mais recompensas\nno início da fase."
+    },
+    "[PINATAPARTY_TITLE_2]": {
+      "pt": "INGRESSOS"
+    },
+    "[PINATAPARTY_DESCRIPTION_2]": {
+      "pt": "Derrote zumbis ou abra piñatas\npara ganhar ingressos."
+    },
+    "[PINATAPARTY_TITLE_3]": {
+      "pt": "TROCAR"
+    },
+    "[PINATAPARTY_DESCRIPTION_3]": {
+      "pt": "Troque seus ingressos por\nplantas especiais na Loja!"
+    },
+    "[PINATAPARTY_TITLE_4]": {
+      "pt": "ATENÇÃO"
+    },
+    "[PINATAPARTY_DESCRIPTION_4]": {
+      "pt": "Os ingressos expiram e são zerados\ntodo domingo à meia-noite."
+    }
+  },
+  "SandboxLevelSettingLyrics": {
+    "Title": {
+      "pt": "Configurações do Modo Sandbox"
+    },
+    "SwitchStageEffect": {
+      "pt": "Alternar Efeitos dos Anos 80"
+    },
+    "SwitchMusic": {
+      "pt": "Alternar Música"
+    },
+    "PushTide": {
+      "pt": "Avançar/Invocar Maré"
+    },
+    "PullTide": {
+      "pt": "Recuar Maré"
+    },
+    "ChangeCards": {
+      "pt": "Trocar Cartas"
+    },
+    "ChangeCardsKeyTip": {
+      "pt": "Roda do Mouse nas Cartas"
+    },
+    "SuperSlow": {
+      "pt": "Congelar Tempo"
+    },
+    "SpawnZombies": {
+      "pt": "Invocar Zumbis Aleatórios"
+    },
+    "SwitchLawn": {
+      "pt": "Alternar Gramado"
+    },
+    "FreePlant": {
+      "pt": "Plantas Gratuitas"
+    },
+    "CoolDownOff": {
+      "pt": "Sem Recarga"
+    },
+    "FreePlantfood": {
+      "pt": "Adubo Infinito"
+    },
+    "DropSunFromSky": {
+      "pt": "Cair Sóis do Céu"
+    }
+  },
+  "Dangerroom": {
+    "Chooser": {
+      "pt": "Escolha uma carta para adicionar ao seu progresso!"
+    },
+    "Accept": {
+      "pt": "ACEITAR"
+    }
+  },
+  "AirRaid": {
+    "Title": {
+      "pt": "Escolha Sua Equipe!"
+    },
+    "Accept": {
+      "pt": "Vamos nessa!"
+    }
+  },
+  "CardDecks": {
+    "CustomCardDecks": {
+      "pt": "Decks Personalizados"
+    },
+    "RecommendedCardDecks": {
+      "pt": "Decks Recomendados"
+    },
+    "ChallengingCardDecks": {
+      "pt": "Decks Desafiadores"
+    },
+    "Title": {
+      "pt": "Decks de Cartas"
+    },
+    "Description": {
+      "pt": "Escolha Suas Sementes Rapidamente!"
+    },
+    "CreateTitle": {
+      "pt": "Criar um Novo Deck!"
+    },
+    "EditTitle": {
+      "pt": "Editar..."
+    },
+    "Enter": {
+      "pt": "Digite o nome do seu deck de cartas..."
+    },
+    "NewCardDeck": {
+      "pt": "Novo Deck"
+    },
+    "Create": {
+      "pt": "CRIAR"
+    },
+    "Done": {
+      "pt": "CONCLUÍDO"
+    },
+    "Delete": {
+      "pt": "EXCLUIR"
+    }
+  },
+  "PlantMedals": {
+    "Title": {
+      "pt": "Medalhas de Plantas"
+    },
+    "Unlock": {
+      "pt": "DESBLOQUEAR"
+    },
+    "Description": {
+      "pt": "Desbloqueie cada medalha de planta com <TARGETBOOSTCOUNT> impulsos."
+    },
+    "ComingSoon": {
+      "pt": "Em\nBreve"
+    }
+  },
+  "Almanac": {
+    "NeverDefeated": {
+      "pt": "Ainda não foi derrotado."
+    },
+    "ViewOnMap": {
+      "pt": "VER NO MAPA"
+    },
+    "Speed": {
+      "pt": "VELOCIDADE"
+    },
+    "Toughness": {
+      "pt": "DUREZA"
+    },
+    "SunCost": {
+      "pt": "CUSTO DE SOL"
+    },
+    "Special": {
+      "pt": "ESPECIAL"
+    },
+    "Recharge": {
+      "pt": "RECARGA"
+    },
+    "GrowTime": {
+      "pt": "CRESCIMENTO"
+    },
+    "Damage": {
+      "pt": "DANO"
+    },
+    "Duration": {
+      "pt": "DURAÇÃO"
+    },
+    "Family": {
+      "pt": "FAMÍLIA"
+    },
+    "Range": {
+      "pt": "ALCANCE"
+    },
+    "Area": {
+      "pt": "ÁREA"
+    },
+    "ArmingTime": {
+      "pt": "ARMAÇÃO"
+    },
+    "PlantFood": {
+      "pt": "EFEITO DE ADUBO"
+    },
+    "SunProduction": {
+      "pt": "PRODUÇÃO DE SOL"
+    }
+  },
+  "PlantFamily": {
+    "Defence": {
+      "pt": "Família Reforça-menta"
+    },
+    "Shadow": {
+      "pt": "Família Oculta-menta"
+    },
+    "Peashooter": {
+      "pt": "Família Apazigua-menta"
+    },
+    "Fire": {
+      "pt": "Família Pimenta-menta"
+    },
+    "Cold": {
+      "pt": "Família Inverno-menta"
+    },
+    "Sharp": {
+      "pt": "Família Lança-menta"
+    },
+    "Lobber": {
+      "pt": "Família Arma-menta"
+    },
+    "Poison": {
+      "pt": "Família Enferma-menta"
+    },
+    "Electricity": {
+      "pt": "Família Fila-menta"
+    },
+    "Slow": {
+      "pt": "Família Contém-menta"
+    },
+    "Magic": {
+      "pt": "Família Encanta-menta"
+    },
+    "Sun": {
+      "pt": "Família Ilumina-menta"
+    },
+    "Melee": {
+      "pt": "Família Impele-menta"
+    },
+    "Explosive": {
+      "pt": "Família Bombarda-menta"
+    },
+    "Nope": {
+      "pt": "Nenhuma"
+    }
+  },
+  "Award": {
+    "Title": {
+      "Plant": {
+        "pt": "Você ganhou uma nova PLANTA!"
+      },
+      "Upgrade": {
+        "pt": "Você ganhou uma nova MELHORIA!"
+      },
+      "Trophy": {
+        "pt": "Você ganhou um novo TROFÉU!"
+      },
+      "WorldKey": {
+        "pt": "Você ganhou uma Chave de Mundo!"
+      },
+      "Dangerroom": {
+        "pt": "Zona Infinita Ativada!"
+      },
+      "NoTitle": {
+        "pt": ""
+      }
+    },
+    "Continue": {
+      "pt": "CONTINUAR"
+    },
+    "Continue2": {
+      "pt": "Clique em qualquer lugar para continuar."
+    }
+  },
+  "GitHubLevelWindow": {
+    "Title": {
+      "pt": "Fases do GitHub"
+    },
+    "Fetching": {
+      "pt": "Buscando..."
+    },
+    "FetchFailed": {
+      "pt": "Busca Interrompida!"
+    },
+    "Internet": {
+      "pt": "Esta fase não foi baixada!\nConecte-se à Internet"
+    },
+    "PlayLocalLevel": {
+      "pt": "Jogar Fases Personalizadas"
+    },
+    "LevelNonExist": {
+      "pt": "A fase não existe."
+    },
+    "LevelNotValid": {
+      "pt": "Os dados da fase são inválidos."
+    },
+    "LevelReadFailed": {
+      "pt": "Falha ao ler a fase."
+    }
+  },
+  "LevelObjectiveWindow": {
+    "Title": {
+      "pt": "Objetivos da Fase"
+    },
+    "Continue": {
+      "pt": "CONTINUAR"
+    },
+    "Goals": {
+      "pt": " Objetivos"
+    }
+  },
+  "Store": {
+    "Discount": {
+      "Title": {
+        "pt": "<DISCOUNT> DE DESCONTO"
+      },
+      "LeftTime": {
+        "pt": "RESTA <LEFTTIME>"
+      }
+    }
+  }
+}
